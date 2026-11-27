@@ -1,0 +1,8 @@
+# Verified 2026-11-27 with Python 3.13 (3.12 also works; 3.11 cannot install numpy 2.5.4)
+mujoco==3.15.0
+numpy==2.5.4
+matplotlib==3.11.2      # plots (joint torque analysis, final presentation, assignment 4)
+scipy==1.18.1           # assignment 4 (ODE integration)
+sympy==1.14.0           # assignment 4 (symbolic Lagrange derivation)
+imageio==2.38.2         # final presentation (images / video)
+imageio-ffmpeg==0.8.2   # final presentation (mp4 writer)

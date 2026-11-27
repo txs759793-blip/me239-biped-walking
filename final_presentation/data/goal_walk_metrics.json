@@ -1,0 +1,55 @@
+{
+  "total_time_s": 7.999999999999341,
+  "plan_end_s": 7.200000000000001,
+  "com_displacement_m": 1.0001287886947996,
+  "final_com_speed_m_s": 5.3920419795800254e-06,
+  "final_feet_x_m": [
+    1.0000472079780216,
+    0.999871391375513
+  ],
+  "peak_pitch_deg": 0.07098005729140495,
+  "touchdowns": 6,
+  "saturated_timesteps": 0,
+  "joint_limit_pen_deg": 0.3694402137327294,
+  "non_foot_contact": false,
+  "peak_torque": {
+    "L_hip": 31.29,
+    "L_knee": 47.2,
+    "L_ankle": 31.95,
+    "R_hip": 30.04,
+    "R_knee": 39.46,
+    "R_ankle": 31.95
+  },
+  "rms_torque": {
+    "L_hip": 8.27,
+    "L_knee": 22.95,
+    "L_ankle": 13.98,
+    "R_hip": 8.18,
+    "R_knee": 21.19,
+    "R_ankle": 14.36
+  },
+  "peak_speed_rad_s": {
+    "L_hip": 2.016,
+    "L_knee": 2.902,
+    "L_ankle": 1.337,
+    "R_hip": 2.016,
+    "R_knee": 3.246,
+    "R_ankle": 1.336
+  },
+  "peak_power_W": {
+    "L_hip": 21.2,
+    "L_knee": 17.2,
+    "L_ankle": 6.2,
+    "R_hip": 21.2,
+    "R_knee": 26.9,
+    "R_ankle": 5.6
+  },
+  "limits": [
+    100.0,
+    100.0,
+    60.0,
+    100.0,
+    100.0,
+    60.0
+  ]
+}

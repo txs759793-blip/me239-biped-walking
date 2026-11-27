@@ -1,0 +1,176 @@
+{
+  "mujoco_version": "3.15.0",
+  "simulation_s": 19.260000000000204,
+  "step_length_m": 0.3,
+  "same_foot_stride_m": 0.6,
+  "swing_s": 0.6,
+  "double_support_s": 0.16,
+  "nominal_steady_speed_m_s": 0.39473684210526316,
+  "measured_steady_speed_m_s": 0.3947258996921003,
+  "minimum_steady_forward_speed_m_s": 0.3178887471635389,
+  "forward_displacement_m": 7.326378219273746,
+  "measured_touchdowns": 24,
+  "touchdowns": [
+    {
+      "time_s": 1.626,
+      "side": "left",
+      "ankle_x_m": 0.29936065574898213
+    },
+    {
+      "time_s": 2.386,
+      "side": "right",
+      "ankle_x_m": 0.5993433426561561
+    },
+    {
+      "time_s": 3.146,
+      "side": "left",
+      "ankle_x_m": 0.8993441137059749
+    },
+    {
+      "time_s": 3.906,
+      "side": "right",
+      "ankle_x_m": 1.1993441336764303
+    },
+    {
+      "time_s": 4.666,
+      "side": "left",
+      "ankle_x_m": 1.4993441340895595
+    },
+    {
+      "time_s": 5.426,
+      "side": "right",
+      "ankle_x_m": 1.7993441340696075
+    },
+    {
+      "time_s": 6.186,
+      "side": "left",
+      "ankle_x_m": 2.0993441340840615
+    },
+    {
+      "time_s": 6.946,
+      "side": "right",
+      "ankle_x_m": 2.3993441340775408
+    },
+    {
+      "time_s": 7.706,
+      "side": "left",
+      "ankle_x_m": 2.699344134048979
+    },
+    {
+      "time_s": 8.466,
+      "side": "right",
+      "ankle_x_m": 2.999344134075581
+    },
+    {
+      "time_s": 9.226,
+      "side": "left",
+      "ankle_x_m": 3.2993441340715584
+    },
+    {
+      "time_s": 9.984,
+      "side": "right",
+      "ankle_x_m": 3.599315552049316
+    },
+    {
+      "time_s": 10.744,
+      "side": "left",
+      "ankle_x_m": 3.899316335786442
+    },
+    {
+      "time_s": 11.504,
+      "side": "right",
+      "ankle_x_m": 4.199316356058486
+    },
+    {
+      "time_s": 12.264,
+      "side": "left",
+      "ankle_x_m": 4.499316356589477
+    },
+    {
+      "time_s": 13.024,
+      "side": "right",
+      "ankle_x_m": 4.799316356559536
+    },
+    {
+      "time_s": 13.784,
+      "side": "left",
+      "ankle_x_m": 5.099316356585612
+    },
+    {
+      "time_s": 14.544,
+      "side": "right",
+      "ankle_x_m": 5.399316356593844
+    },
+    {
+      "time_s": 15.304,
+      "side": "left",
+      "ankle_x_m": 5.69931635658774
+    },
+    {
+      "time_s": 16.064,
+      "side": "right",
+      "ankle_x_m": 5.999316356597694
+    },
+    {
+      "time_s": 16.824,
+      "side": "left",
+      "ankle_x_m": 6.299316356578921
+    },
+    {
+      "time_s": 17.584,
+      "side": "right",
+      "ankle_x_m": 6.59931635660018
+    },
+    {
+      "time_s": 18.344,
+      "side": "left",
+      "ankle_x_m": 6.899316356581919
+    },
+    {
+      "time_s": 19.104,
+      "side": "right",
+      "ankle_x_m": 7.199316356596685
+    }
+  ],
+  "peak_pelvis_pitch_deg": 0.12726137636701076,
+  "maximum_lateral_drift_m": 2.7755575615628914e-17,
+  "peak_joint_torques_Nm": [
+    91.28848936554525,
+    47.35341734407882,
+    35.267271640438246,
+    91.37021862565464,
+    47.353103890211585,
+    35.24715830452528
+  ],
+  "torque_limits_Nm": [
+    100.0,
+    100.0,
+    60.0,
+    100.0,
+    100.0,
+    60.0
+  ],
+  "saturated_timesteps": 0,
+  "maximum_joint_limit_penetration_deg": 0.0,
+  "peak_lowest_foot_point_clearance_m": [
+    0.01790085664745484,
+    0.017843449740134416
+  ],
+  "maximum_loaded_foot_tracking_error_m": 0.0012121989704703684,
+  "maximum_planned_pressure_center_violation_m": 0.0,
+  "maximum_planned_friction_ratio": 0.2871825130093449,
+  "non_foot_ground_contact": false,
+  "pelvis_weld_active": false,
+  "external_forces_applied": false,
+  "qpos_overwritten_during_dynamics": false,
+  "warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "scope": "Default planar flat-ground gait; disturbance and 3D balance robustness untested."
+}

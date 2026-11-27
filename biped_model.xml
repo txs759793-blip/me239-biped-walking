@@ -1,0 +1,87 @@
+
+<mujoco model="simple_human_legs_torso_2d">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" iterations="60" cone="elliptic" />
+  <statistic center="0 0 0.78" extent="1.6" />
+  <visual>
+    <global azimuth="90" elevation="0" offwidth="900" offheight="900" />
+    <headlight ambient="0.4 0.4 0.4" diffuse="0.7 0.7 0.7" specular="0.2 0.2 0.2" />
+    <rgba haze="0.92 0.94 0.97 1" />
+  </visual>
+  <default>
+    <joint type="hinge" limited="true" damping="1.5" armature="0.01" />
+    <geom contype="1" conaffinity="1" condim="3" friction="0.8 0.005 0.0001" solref="0.02 1" />
+    <site type="sphere" size="0.048" rgba="0.24 0.28 0.34 1" />
+    <general ctrllimited="true" forcelimited="true" dyntype="none" gaintype="fixed" biastype="affine" />
+    <default class="left">
+      <geom rgba="0.20 0.52 0.86 1" />
+    </default>
+    <default class="right">
+      <geom rgba="0.96 0.51 0.22 1" />
+    </default>
+  </default>
+  <asset>
+    <texture name="sky" type="skybox" builtin="gradient" rgb1="0.82 0.88 0.95" rgb2="0.97 0.98 1" width="256" height="1536" />
+    <texture name="floor_grid" type="2d" builtin="checker" rgb1="0.88 0.90 0.93" rgb2="0.76 0.80 0.85" width="512" height="512" />
+    <material name="floor_material" texture="floor_grid" texrepeat="8 8" texuniform="true" reflectance="0.05" />
+  </asset>
+  <worldbody>
+    <camera name="side_view" pos="0 -4 0.80" xyaxes="1 0 0 0 0 1" fovy="30" />
+    <light name="key_light" pos="1 -2 3" dir="-0.3 0.5 -1" directional="true" />
+    <geom name="ground" type="plane" size="0 0 0.1" material="floor_material" />
+    <body name="pelvis" pos="0 0 0.937">
+      <joint name="root_x" type="slide" axis="1 0 0" limited="false" damping="0" armature="0" stiffness="0" frictionloss="0" />
+      <joint name="root_z" type="slide" axis="0 0 1" limited="false" damping="0" armature="0" stiffness="0" frictionloss="0" />
+      <joint name="root_pitch" type="hinge" axis="0 1 0" limited="false" damping="0" armature="0" stiffness="0" frictionloss="0" />
+      <geom name="pelvis_geom" type="box" size="0.085 0.15 0.055" mass="8" rgba="0.30 0.36 0.44 1" />
+      <site name="pelvis_center" size="0.018" rgba="0.95 0.95 0.95 1" />
+      <geom name="waist_visual" type="cylinder" pos="0 0 0.09" size="0.065 0.06" mass="0" contype="0" conaffinity="0" rgba="0.24 0.28 0.34 1" />
+      <body name="torso" pos="0 0 0.35">
+        <geom name="torso_geom" type="box" size="0.10 0.18 0.25" mass="20" rgba="0.40 0.49 0.59 1" />
+      </body>
+      <body name="left_thigh" pos="0 0.10 -0.06" childclass="left">
+        <joint name="left_hip" axis="0 -1 0" range="-0.523599 1.396263" />
+        <geom name="left_thigh_geom" type="capsule" fromto="0 0 0 0 0 -0.40" size="0.045" mass="4" />
+        <site name="left_hip_marker" size="0.050" />
+        <body name="left_shin" pos="0 0 -0.40">
+          <joint name="left_knee" axis="0 1 0" range="0 2.094395" />
+          <geom name="left_shin_geom" type="capsule" fromto="0 0 0 0 0 -0.40" size="0.035" mass="3" />
+          <site name="left_knee_marker" />
+          <body name="left_foot" pos="0 0 -0.40">
+            <joint name="left_ankle" axis="0 -1 0" range="-0.610865 0.436332" />
+            <geom name="left_foot_geom" type="box" pos="0.055 0 -0.05" size="0.13 0.06 0.025" mass="1" />
+            <site name="left_ankle_marker" size="0.036" />
+            <site name="left_sole" type="box" pos="0.055 0 -0.075" size="0.125 0.055 0.001" rgba="0.1 0.15 0.22 0.8" />
+          </body>
+        </body>
+      </body>
+      <body name="right_thigh" pos="0 -0.10 -0.06" childclass="right">
+        <joint name="right_hip" axis="0 -1 0" range="-0.523599 1.396263" />
+        <geom name="right_thigh_geom" type="capsule" fromto="0 0 0 0 0 -0.40" size="0.045" mass="4" />
+        <site name="right_hip_marker" size="0.050" />
+        <body name="right_shin" pos="0 0 -0.40">
+          <joint name="right_knee" axis="0 1 0" range="0 2.094395" />
+          <geom name="right_shin_geom" type="capsule" fromto="0 0 0 0 0 -0.40" size="0.035" mass="3" />
+          <site name="right_knee_marker" />
+          <body name="right_foot" pos="0 0 -0.40">
+            <joint name="right_ankle" axis="0 -1 0" range="-0.610865 0.436332" />
+            <geom name="right_foot_geom" type="box" pos="0.055 0 -0.05" size="0.13 0.06 0.025" mass="1" />
+            <site name="right_ankle_marker" size="0.036" />
+            <site name="right_sole" type="box" pos="0.055 0 -0.075" size="0.125 0.055 0.001" rgba="0.1 0.15 0.22 0.8" />
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <weld name="pelvis_support" body1="pelvis" active="false" />
+  </equality>
+  <actuator>
+    <general name="left_hip_target" joint="left_hip" gainprm="180 0 0" biasprm="0 -180 -15" ctrlrange="-0.523599 1.396263" forcerange="-100 100" />
+    <general name="left_knee_target" joint="left_knee" gainprm="160 0 0" biasprm="0 -160 -12" ctrlrange="0 2.094395" forcerange="-100 100" />
+    <general name="left_ankle_target" joint="left_ankle" gainprm="90 0 0" biasprm="0 -90 -8" ctrlrange="-0.610865 0.436332" forcerange="-60 60" />
+    <general name="right_hip_target" joint="right_hip" gainprm="180 0 0" biasprm="0 -180 -15" ctrlrange="-0.523599 1.396263" forcerange="-100 100" />
+    <general name="right_knee_target" joint="right_knee" gainprm="160 0 0" biasprm="0 -160 -12" ctrlrange="0 2.094395" forcerange="-100 100" />
+    <general name="right_ankle_target" joint="right_ankle" gainprm="90 0 0" biasprm="0 -90 -8" ctrlrange="-0.610865 0.436332" forcerange="-60 60" />
+  </actuator>
+</mujoco>
